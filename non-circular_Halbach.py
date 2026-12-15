@@ -405,7 +405,7 @@ ax[1].plot(np.real(positions), np.imag(positions), 'k-')
 ax[1].contour(np.real(sampling_points),
             np.imag(sampling_points),
             np.real(W),  # z component of the vector potential
-            contour_levels)
+            contour_levels, colors='black', linestyles='solid', linewidths=0.5)
 
 ax[1].set_xlim(-radius , radius)
 ax[1].set_ylim(-radius , radius)
