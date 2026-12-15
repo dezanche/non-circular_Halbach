@@ -15,11 +15,11 @@ select the desired shape from the pull-down menu and hit OK to start the calcula
 
 ## Output (rectangle shape chosen as example)
 ### Figure 1
-3D rendering of 20 magnet bars arranged around the rectangle cross section:
+3D rendering of 20 magnetized bars arranged around the rectangle cross section:
 ![Figure 1](./images/fig1.png)
 
 ### Figure 2
-Section through the central plane of the arrangement in Fig. 1, showing _B_ field magnitude and field lines:
+Section through the central plane of the arrangement in Fig. 1, showing _B_ field magnitude and field lines (calculated by `magpylib`):
 ![Figure 2](./images/fig2.png)
 
 ### Figure 3
@@ -39,7 +39,7 @@ Area enclosed within original shape = 0.026559082512757515
 Area enclosed within original shape scaled by 80.0 % = 0.016997812808164814
 Area enclosed within shape determined by field minima = 0.014572067735135474
 ```
-The first CoV result (coefficient of variation) is the percent variation of the _B_ field magnitude within the grey outline. This homogeneity is quite poor because the grey contour includes regions where the field approaches zero. The white outline avoids these field minima and is a more representative region of high uniformity (lower CoV). The areas enclosed in each shape allow comparisons of different shapes based on the usable cross section relative to the total cross section.
+The first CoV result (coefficient of variation) is the percent variation of the _B_ field magnitude within the grey outline. In the case of the rectangle this homogeneity is quite poor because the grey contour includes regions where the field approaches zero. The white outline avoids these field minima and is a more representative region of high uniformity (lower CoV). The areas enclosed in each contour allow comparisons of different shapes based on the usable cross section relative to the total cross section.
 
 ## Licenses
 This repository is free software: you can redistribute it and/or modify it under the terms of the [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html) as published by the Free Software Foundation, either version 3 of the License, or any later version.\
